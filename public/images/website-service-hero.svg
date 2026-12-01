@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="620" viewBox="0 0 960 620" fill="none" role="img" aria-labelledby="svg-title svg-desc">
+  <title id="svg-title">Сайт под ключ — от структуры до запуска</title>
+  <desc id="svg-desc">Иллюстрация услуги разработки сайтов: пример готовой страницы с призывом к действию, уведомление о полученной заявке и четыре этапа работы — структура, дизайн, разработка, запуск.</desc>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="960" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0F4FF"/><stop offset="1" stop-color="#E8EEFF"/>
+    </linearGradient>
+    <linearGradient id="illustration" x1="554" y1="165" x2="817" y2="401" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF0FF"/><stop offset="1" stop-color="#D8E3FF"/>
+    </linearGradient>
+    <linearGradient id="screenGraph" x1="597" y1="288" x2="768" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8FA9FF"/><stop offset="1" stop-color="#4867F5"/>
+    </linearGradient>
+    <linearGradient id="primary" x1="150" y1="0" x2="350" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5575FF"/><stop offset="1" stop-color="#3F5EE9"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#A4B8EF" opacity=".52"/>
+    </pattern>
+    <filter id="windowShadow" x="40" y="47" width="878" height="525" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="19" stdDeviation="23" flood-color="#4061B9" flood-opacity=".13"/>
+    </filter>
+    <filter id="cardShadow" x="0" y="0" width="960" height="620" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="7" stdDeviation="12" flood-color="#3C55A8" flood-opacity=".14"/>
+    </filter>
+    <clipPath id="canvasClip"><rect x="1" y="1" width="958" height="618" rx="38"/></clipPath>
+    <clipPath id="websiteClip"><rect x="116" y="111" width="728" height="387" rx="23"/></clipPath>
+  </defs>
+
+  <!-- Background: self-contained and safe on light pages. -->
+  <g clip-path="url(#canvasClip)">
+    <rect width="960" height="620" fill="url(#canvas)"/>
+    <rect x="0" y="0" width="960" height="620" fill="url(#dots)"/>
+    <circle cx="760" cy="125" r="225" fill="#DCE5FF" opacity=".54"/>
+    <circle cx="120" cy="560" r="170" fill="#D9E3FF" opacity=".45"/>
+    <path d="M-35 465C117 382 166 493 283 439" stroke="#9DB2F1" stroke-width="2" stroke-dasharray="5 9" opacity=".56"/>
+    <path d="M818 154C883 178 902 231 973 230" stroke="#9DB2F1" stroke-width="2" stroke-dasharray="5 9" opacity=".65"/>
+  </g>
+  <rect x="1" y="1" width="958" height="618" rx="38" stroke="#D7E1FF" stroke-width="2"/>
+
+  <!-- Small service identity label -->
+  <g>
+    <rect x="40" y="33" width="255" height="43" rx="13" fill="#FFFFFF" stroke="#D9E3FF"/>
+    <rect x="52" y="45" width="20" height="20" rx="6" fill="#4564F1"/>
+    <rect x="57" y="50" width="10" height="10" rx="2" stroke="white" stroke-width="1.8"/>
+    <text x="83" y="60" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.05" fill="#354A8C">САЙТ ПОД КЛЮЧ</text>
+  </g>
+
+  <!-- Main website browser -->
+  <g filter="url(#windowShadow)">
+    <rect x="116" y="111" width="728" height="387" rx="23" fill="white"/>
+  </g>
+  <g clip-path="url(#websiteClip)">
+    <rect x="116" y="111" width="728" height="49" fill="#F7F9FF"/>
+    <path d="M116 160H844" stroke="#E6ECF8" stroke-width="1.5"/>
+    <circle cx="143" cy="136" r="5" fill="#D4DCEE"/>
+    <circle cx="161" cy="136" r="5" fill="#D4DCEE"/>
+    <circle cx="179" cy="136" r="5" fill="#D4DCEE"/>
+    <rect x="274" y="123" width="332" height="27" rx="9" fill="#EBF0FA"/>
+    <path d="M290 135v-3a4 4 0 018 0v3m-8 0h8v7h-8z" stroke="#8093B9" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="311" y="141" font-family="Inter, Arial, sans-serif" font-size="14" fill="#62749C">ваш-бизнес.рф</text>
+    <path d="M756 132a8 8 0 111 10" stroke="#A2B0CE" stroke-width="1.7" stroke-linecap="round"/>
+    <path d="M756 129v5h5" stroke="#A2B0CE" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Navigation row of the demonstration site -->
+    <rect x="153" y="177" width="28" height="28" rx="9" fill="#4665F3"/>
+    <path d="M161 191h12m-6-6v12" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="191" y="196" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#192331">Бизнес</text>
+    <text x="375" y="195" font-family="Inter, Arial, sans-serif" font-size="13.5" fill="#75809A">Услуги</text>
+    <text x="437" y="195" font-family="Inter, Arial, sans-serif" font-size="13.5" fill="#75809A">О нас</text>
+    <text x="496" y="195" font-family="Inter, Arial, sans-serif" font-size="13.5" fill="#75809A">Контакты</text>
+
+    <!-- Content in the website preview -->
+    <rect x="153" y="235" width="184" height="26" rx="9" fill="#EBF1FF"/>
+    <circle cx="168" cy="248" r="4" fill="#4564F1"/>
+    <text x="180" y="253" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#4961A6">САЙТ ДЛЯ КЛИЕНТОВ</text>
+    <text x="151" y="297" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-1" fill="#192331">Ваш бизнес</text>
+    <text x="151" y="335" font-family="Inter, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-1" fill="#192331">в интернете</text>
+    <text x="153" y="361" font-family="Inter, Arial, sans-serif" font-size="14.5" fill="#66748E">Удобно знакомиться с услугами,</text>
+    <text x="153" y="382" font-family="Inter, Arial, sans-serif" font-size="14.5" fill="#66748E">выбирать и оставлять заявку.</text>
+    <rect x="153" y="402" width="179" height="42" rx="10" fill="#4665F1"/>
+    <text x="171" y="429" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Оставить заявку</text>
+    <path d="M311 420h9m-4-4 4 4-4 4" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g opacity=".96">
+      <circle cx="363" cy="426" r="10" fill="#EEF3FF"/>
+      <path d="m359 425 3 3 5-6" stroke="#4564F1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="380" y="431" font-family="Inter, Arial, sans-serif" font-size="13" fill="#687798">Без лишних шагов</text>
+    </g>
+
+    <!-- Website's visual content: a dashboard-like product image -->
+    <rect x="559" y="225" width="240" height="236" rx="18" fill="url(#illustration)"/>
+    <circle cx="749" cy="260" r="39" fill="#F9FBFF" opacity=".58"/>
+    <circle cx="578" cy="431" r="44" fill="#F4F7FF" opacity=".7"/>
+    <g filter="url(#cardShadow)">
+      <rect x="586" y="258" width="193" height="150" rx="15" fill="#FFFFFF"/>
+    </g>
+    <rect x="600" y="274" width="101" height="9" rx="4.5" fill="#D8E1F7"/>
+    <rect x="600" y="290" width="63" height="6" rx="3" fill="#E8ECF7"/>
+    <rect x="605" y="348" width="22" height="45" rx="5" fill="#C9D6FF"/>
+    <rect x="636" y="326" width="22" height="67" rx="5" fill="#A8BAFF"/>
+    <rect x="667" y="342" width="22" height="51" rx="5" fill="#7791FF"/>
+    <rect x="698" y="306" width="22" height="87" rx="5" fill="#506EF6"/>
+    <rect x="729" y="311" width="22" height="82" rx="5" fill="#4564F1" opacity=".74"/>
+    <path d="m605 332 44-26 32 15 49-40" stroke="#4867F5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="730" cy="281" r="5" fill="#4564F1" stroke="white" stroke-width="2"/>
+    <!-- Small responsive smartphone overlay -->
+    <g filter="url(#cardShadow)">
+      <rect x="755" y="333" width="54" height="102" rx="12" fill="#FFFFFF" stroke="#C8D4F8" stroke-width="2"/>
+    </g>
+    <rect x="760" y="340" width="44" height="84" rx="7" fill="#F3F6FF"/>
+    <rect x="766" y="347" width="31" height="6" rx="3" fill="#708AFB"/>
+    <rect x="766" y="358" width="22" height="4" rx="2" fill="#B7C7ED"/>
+    <rect x="766" y="370" width="31" height="22" rx="4" fill="#D7E2FF"/>
+    <rect x="766" y="398" width="31" height="9" rx="3" fill="#4665F1"/>
+    <rect x="775" y="427" width="14" height="2" rx="1" fill="#CAD4EF"/>
+
+    <path d="M116 476H844" stroke="#EEF1F8" stroke-width="1.5"/>
+    <circle cx="153" cy="488" r="4" fill="#58BA9E"/>
+    <text x="165" y="493" font-family="Inter, Arial, sans-serif" font-size="13" fill="#6D7B94">Быстро · Адаптивно · С аналитикой</text>
+  </g>
+  <rect x="116.8" y="111.8" width="726.4" height="385.4" rx="22" stroke="#DAE2F2" stroke-width="1.6"/>
+
+  <!-- Result: an actual lead from the website -->
+  <g filter="url(#cardShadow)">
+    <rect x="682" y="367" width="238" height="99" rx="17" fill="#FFFFFF"/>
+  </g>
+  <rect x="696" y="384" width="42" height="42" rx="12" fill="#E5F7F1"/>
+  <path d="m707 404 7 7 14-15" stroke="#23A77A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="747" y="402" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="750" fill="#1B2938">Новая заявка!</text>
+  <text x="747" y="424" font-family="Inter, Arial, sans-serif" font-size="13" fill="#6F7E94">Форма отправлена</text>
+  <rect x="697" y="442" width="202" height="1.5" rx=".75" fill="#EDF0F7"/>
+  <circle cx="705" cy="454" r="3.5" fill="#4868F3"/>
+  <text x="716" y="458" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#627195">Конверсия в обращение</text>
+
+  <!-- Publication status above the website -->
+  <g filter="url(#cardShadow)">
+    <rect x="667" y="48" width="253" height="79" rx="17" fill="#FFFFFF"/>
+  </g>
+  <rect x="684" y="65" width="43" height="43" rx="13" fill="#E6EEFF"/>
+  <path d="M695 88v-9h21v9m-19 0v7h17v-7m-12 0 4-4 4 4" stroke="#4765F0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="715" cy="97" r="6.5" fill="#1FA77A" stroke="white" stroke-width="2"/>
+  <path d="m712.5 97 1.8 1.8 3.3-3.3" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="741" y="79" font-family="Inter, Arial, sans-serif" font-size="15.5" font-weight="750" fill="#1A2637">Сайт запущен</text>
+  <text x="741" y="100" font-family="Inter, Arial, sans-serif" font-size="12.5" fill="#71809C">Доступен клиентам 24/7</text>
+
+  <!-- Simple, legible process line -->
+  <g filter="url(#cardShadow)">
+    <rect x="42" y="519" width="876" height="78" rx="19" fill="#FFFFFF"/>
+  </g>
+  <rect x="42.8" y="519.8" width="874.4" height="76.4" rx="18.2" stroke="#DCE5FF" stroke-width="1.6"/>
+
+  <!-- Stage 1 -->
+  <rect x="63" y="536" width="46" height="44" rx="13" fill="#E9EFFF"/>
+  <path d="M77 547h18M77 555h13M77 563h17" stroke="#4F6CF0" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="121" y="555" font-family="Inter, Arial, sans-serif" font-size="16.5" font-weight="750" fill="#1A2637">Структура</text>
+  <text x="121" y="573" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#8290A7">Смыслы и блоки</text>
+  <path d="M264 557h21m-6-6 6 6-6 6" stroke="#9BADCF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 2 -->
+  <rect x="300" y="536" width="46" height="44" rx="13" fill="#E9EFFF"/>
+  <rect x="313" y="547" width="21" height="18" rx="4" stroke="#4F6CF0" stroke-width="2"/>
+  <path d="m317 561 5-5 3 3 6-7" stroke="#4F6CF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="358" y="555" font-family="Inter, Arial, sans-serif" font-size="16.5" font-weight="750" fill="#1A2637">Дизайн</text>
+  <text x="358" y="573" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#8290A7">Удобный интерфейс</text>
+  <path d="M474 557h21m-6-6 6 6-6 6" stroke="#9BADCF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 3 -->
+  <rect x="509" y="536" width="46" height="44" rx="13" fill="#E9EFFF"/>
+  <path d="m523 548-7 10 7 10m18-20 7 10-7 10m-7-22-7 24" stroke="#4F6CF0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="567" y="555" font-family="Inter, Arial, sans-serif" font-size="16.5" font-weight="750" fill="#1A2637">Разработка</text>
+  <text x="567" y="573" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#8290A7">Код и интеграции</text>
+  <path d="M700 557h21m-6-6 6 6-6 6" stroke="#9BADCF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 4 -->
+  <rect x="734" y="536" width="46" height="44" rx="13" fill="#4665F1"/>
+  <path d="m746 558 8 8 14-16" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="792" y="555" font-family="Inter, Arial, sans-serif" font-size="16.5" font-weight="750" fill="#1A2637">Запуск</text>
+  <text x="792" y="573" font-family="Inter, Arial, sans-serif" font-size="11.5" fill="#8290A7">Готов к работе</text>
+</svg>

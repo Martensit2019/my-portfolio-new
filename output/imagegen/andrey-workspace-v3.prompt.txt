@@ -1,0 +1,12 @@
+Mode: built-in image_gen
+
+Use case: identity-preserve, precise proportion correction.
+Edit image 1 (andrey-workspace-v2.png). The user specifically says the head is unnaturally large. Correct this one defect convincingly.
+
+Make the entire head, including scalp, face, ears and jaw, approximately 18–22% smaller in both width and height relative to the existing shoulders and torso. Do not just shrink the facial features inside the same large skull. Keep the head attached anatomically to the neck and collar at the same natural position; reconstruct the small surrounding background area seamlessly. The top of the head should consequently be lower and the head-to-shoulder proportions should read as a naturally photographed adult man, not an enlarged portrait head composited onto a body. Maintain a realistic neck width and length, avoid a tiny or pin head. Use the seated pose reference (image 3) as guidance for a normal adult head-to-body ratio.
+
+Identity: Image 2 (andrey-original.jpg) is the real identity reference. Retain the exact same recognizable facial structure, eyes, nose, mouth, short buzz cut/receding hairline, brown stubble and apparent age. Preserve identity while changing the overall anatomical scale. Do not turn him into the man in image 3.
+
+Preserve everything else from image 1 as closely as possible: seated position on the right, torso angled toward the desk, head turned toward the camera, slight closed-mouth smile, light blue rolled-sleeve shirt, both arms and hands, desk, chair, ultrawide curved display with the Galochka website and code editor, keyboard, mouse, headphones, phone stand, closed laptop at the front left, mug, notebook, plants, window daylight, landscape composition and camera angle. Do not compensate by enlarging the body, zooming the camera or cropping the picture. Preserve the realistic photographic lighting, skin texture and perspective.
+
+Deliver a single corrected photorealistic photograph, same landscape framing. No captions, overlays, borders, watermarks, new people or new objects. Main requirement: noticeably reduce the oversized whole head while retaining a believable, recognizable person.

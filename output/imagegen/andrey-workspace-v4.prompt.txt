@@ -1,0 +1,12 @@
+Mode: built-in image_gen
+
+Use case: identity-preserve, small anatomical proportion adjustment.
+Edit image 1 (andrey-workspace-v3.png). The head was made a little too small in the last edit. Make a careful intermediate version.
+
+Increase the ENTIRE head, including scalp, face, ears and jaw, by only about 8–10% in width and height relative to image 1. This is a modest correction, not a return to the larger head in image 2. Image 2 (v2) is the upper size limit and is too large: aim visually halfway between the head proportions of images 1 and 2. Keep the chin/neck attachment near its current natural location; the small enlargement should mainly extend upward and slightly sideways. Maintain a believable neck, collar and shoulder junction. Do not enlarge just the facial features inside an unchanged skull, do not enlarge the body, and do not change the camera position or crop.
+
+Image 3 (andrey-original.jpg) is the real identity reference. Preserve this exact man's recognizable eyes, nose, mouth, head shape, receding very short buzz cut, short brown stubble and natural apparent age. Maintain the same slight closed-mouth smile and direct look toward the camera from image 1.
+
+Everything else must remain visually unchanged from image 1: body size and seated pose, light blue rolled-sleeve shirt, shoulders, forearms and hands, chair, wooden desk, ultrawide curved monitor with the Galochka website and code editor, keyboard, mouse, closed laptop, headphones, phone stand, mug, notebook, plants and daylight. Fill the tiny surrounding background changes seamlessly. Preserve the landscape framing, natural editorial photography and realistic skin texture.
+
+The goal is a natural adult head-to-body ratio between the two previous attempts, with a subtle enlargement from v3. Do not exaggerate the correction. One standalone photorealistic image, no captions, collage, frames or watermarks.

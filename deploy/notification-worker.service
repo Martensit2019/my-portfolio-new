@@ -1,0 +1,22 @@
+[Unit]
+Description=Уведомления портфолио
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=portfolio
+WorkingDirectory=/srv/portfolio/current
+EnvironmentFile=/etc/portfolio/worker.env
+Environment=NODE_ENV=production
+Environment=APP_ENV=production
+ExecStart=/usr/bin/node --import tsx scripts/notification-worker.ts
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,5 @@
+<script setup lang="ts">
+import { site } from '~/data/site'
+usePageSeo('Контакты и обсуждение проекта', 'Обсудить сайт, вёрстку или автоматизацию с Андреем Спичаком. Telegram, email, телефон и форма для предварительной оценки проекта.', '/contacts')
+</script>
+<template><div><section class="page-hero contacts-hero"><div class="container"><span class="eyebrow">На связи</span><h1>Хорошие проекты<br>начинаются <span class="text-blue">с разговора.</span></h1><p class="page-intro">Можно прийти с готовым заданием или просто с идеей.<br>Вместе определим следующий шаг.</p><div class="contact-channels"><TelegramLink source="contacts"><AppIcon name="telegram" /> Telegram <strong>{{ site.telegram.displayUsername }}</strong></TelegramLink><a :href="`mailto:${site.email}`"><AppIcon name="mail" /> Email <strong>{{ site.email }}</strong></a><a :href="`tel:${site.phone}`"><AppIcon name="phone" /> Телефон <strong>{{ site.phoneLabel }}</strong></a></div></div></section><ContactSection standalone /></div></template>

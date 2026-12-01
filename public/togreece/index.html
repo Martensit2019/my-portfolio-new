@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="/archive-vendor/fonts/pt-sans.css">
+    <link rel="stylesheet" href="css/jquery.fancybox.min.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+<meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="/archive-vendor/archive.css"></head>
+
+<body><div data-archive-guard style="position:fixed;bottom:8px;left:8px;right:8px;z-index:2147483647;background:#17202c;color:#fff;padding:10px 16px;border-radius:8px;font:13px/1.5 Arial,sans-serif;text-align:center">Архивная демонстрация. Формы отключены. <a href="/portfolio" style="color:#c3d0ff;text-decoration:underline">Вернуться к портфолио</a></div>
+    <header class="header">
+        <div class="top__header">
+            <div class="container">
+                <div class="top__header-wrapper">
+                    <div class="logo">
+                        <img src="images/logo.png" alt="">
+                    </div>
+                    <div class="top__header-content">
+                        <div class="top__header-contacts">
+                            <a class="header__phone" href="tel:79876543210">+7 (987) 654-32-10</a>
+                            <a class="header__phone " href="tel:74956003210">+7 (495) 600-32-10</a>
+                            <a class="header__email" href="mailto:greecetravel@gmail.com">greecetravel@gmail.com</a>
+                        </div>
+                        <div class="menu__wrapperer">
+                            <nav class="menu">
+                                <div class="menu__btn">
+                                    <span></span>
+                                </div>
+                                <ul>
+                                    <li><a href="#main">О нас</a></li>
+                                    <li><a href="#calc">Трансферы</a></li>
+                                    <li><a href="#excursion">Экскурсии</a></li>
+                                    <li><a href="#gallery">Фотогалерея</a></li>
+                                    <li><a href="#footer">Контакты</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container container__relative">
+            <img class="mayak" src="images/mayak.png" alt="">
+            <div class="header__content"></div>
+            <div class="header__content-title">туры в&nbsp;грецию</div>
+            <div class="header__content-subtitle">трансферы&экскурсии</div>
+            <div class="header__content-desc">Оставьте заявку, и мы подберем вам индивидуальный тур по доступным ценам за 30 минут.</div>
+            <a data-fancybox data-src="#modal" href="javascript:;" href="#" class="btn-general btn-mob">Оставить заявку</a>
+        </div>
+        </div>
+    </header>
+    <section id="main" class="main">
+        <div class="container">
+            <div class="main__wrapper">
+                <img src="images/main-bg.png" alt="">
+                <div class="main__list">
+                    <ul>
+                        <li>10 лет работы с турами в Грецию</li>
+                        <li>Отдохнули более 800 клиентов</li>
+                        <li>В нашей базе более 300 отелей</li>
+                        <li>Работаем напрямую, без посредников</li>
+                        <li>Персональный менеджер в каждой поездке</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="calc" class="calc">
+        <div class="container">
+            <div class="calc__wrapper">
+                <div class="calc__title">Трансферы GreeceTravel</div>
+                <div class="calc__form">
+                    <div class="calc__form-wrapper">
+                        <div class="calc__departure">
+                            <div class="calc__departure-title">отправление</div>
+                            <label>Дата отправления<input type="date" name="date1" id="davaToday" value="" /></label>
+                            <label>Место посадки
+                                <select name="" id="">
+                                    <option value="">Москва / Шереметьево</option>
+                                    <option value="">Москва / Шереметьево</option>
+                                    <option value="">Москва / Шереметьево</option>
+                                </select>
+                            </label>
+                        </div>
+                        <div class="calc__arrival">
+                            <div class="calc__arrival-title">возвращение</div>
+                            <label>Дата возвращения<label><input type="date" name="date2" id="davaToday2" value="" /></label></label>
+                            <label>Место прибытия
+                                <select name="" id="">
+                                    <option value="">Афины / аэропорт</option>
+                                    <option value="">Афины / аэропорт</option>
+                                    <option value="">Афины / аэропорт</option>
+                                </select>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="calc__slider">
+                        Число пассажиров<br>
+                        <div class="calc__slider-count">
+                            <div id="rangevalue"></div>
+                        </div>
+                        <input type="range" min="1" max="10" value="3" step="1" class="range" id="range">
+                    </div>
+                    <div class="calc__slider-total">Цена: 28100 руб.</div>
+                    <a data-fancybox data-src="#modal" href="javascript:;" href="#" class="calc-btn btn-general">Оставить заявку</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="transfer">
+        <div class="container">
+            <div class="transfer__title">Самые популярные <span>трансферы</span></div>
+            <div class="transfer__items">
+                <div class="transfer__item">
+                    <img src="images/transfer1.jpg" alt="">
+                    <div class="transfer__item-title">Афины — Глифада (о. Корфу)</div>
+                    <a data-fancybox data-src="#modal" href="javascript:;" href="#" class="btn-general">Забронировать</a>
+                    <div class="transfer__item-price">От 60 €</div>
+                </div>
+                <div class="transfer__item">
+                    <img src="images/transfer2.jpg" alt="">
+                    <div class="transfer__item-title">Салоники — Агиос Николаос</div>
+                    <a data-fancybox data-src="#modal" href="javascript:;" href="#" class="btn-general">Забронировать</a>
+                    <div class="transfer__item-price">От 100 €</div>
+                </div>
+                <div class="transfer__item">
+                    <img src="images/transfer3.jpg" alt="">
+                    <div class="transfer__item-title">Афины — Лагониси</div>
+                    <a data-fancybox data-src="#modal" href="javascript:;" href="#" class="btn-general">Забронировать</a>
+                    <div class="transfer__item-price">От 65 €</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="excursion" class="excursion">
+        <div class="container">
+            <div class="excursion__title">Самые популярные <span>экскурсии</span></div>
+            <div class="excursion__items">
+                <div class="excursion__item">
+                    <img src="images/excursion1.jpg" alt="">
+                    <div class="excursion__item-title">Вокруг Афона на корабле</div>
+                    <div class="excursion__item-desc">
+                        Афон — Православная Монашеская Республика, здесь находится двадцать монастырей. Мужчины могут посетить русский Свято-Пантелеймонов монастырь (Россикон).
+                    </div>
+                    <a data-fancybox data-src="#modal" href="javascript:;" href="#" class="btn-general">Забронировать</a>
+                    <div class="excursion__item-price">От 60 €</div>
+                </div>
+                <div class="excursion__item">
+                    <img src="images/excursion2.jpg" alt="">
+                    <div class="excursion__item-title">Древние Афины</div>
+                    <div class="excursion__item-desc">
+                        Посещение Акрополя, площади Агора, Парфенона, храма Зевса, театра Одеона, самого старого района города — Плака. Прогулка по древним узким улочам нетуристических Афин.
+                    </div>
+                    <a data-fancybox data-src="#modal" href="javascript:;" href="#" class="btn-general">Забронировать</a>
+                    <div class="excursion__item-price">От 100 €</div>
+                </div>
+                <div class="excursion__item">
+                    <img src="images/excursion3.jpg" alt="">
+                    <div class="excursion__item-title">Вечерние Салоники</div>
+                    <div class="excursion__item-desc">
+                        Посещение смотровой на самом высоком холме, прогулка по набережной. Небольшой круиз на прогулочном корабле, чаепитие в кафе на вершине телевизионной башни.
+                    </div>
+                    <a data-fancybox data-src="#modal" href="javascript:;" href="#" class="btn-general">Забронировать</a>
+                    <div class="excursion__item-price">От 65 €</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="gallery__title">
+                Фотогалерея <span>GreeceTravel</span></div>
+            <div class="gallery__items">
+                <div class="gallery__item">
+                    <img src="images/gallery1.jpg" alt="">
+                    <div class="gallery__item-title">Аркадия, ущелье Лусио</div>
+                </div>
+                <div class="gallery__item">
+                    <img src="images/gallery2.jpg" alt="">
+                    <div class="gallery__item-title">Дельфийский Толос</div>
+                </div>
+                <div class="gallery__item">
+                    <img src="images/gallery3.jpg" alt="">
+                    <div class="gallery__item-title">Салоники, храм апостола Павла</div>
+                </div>
+
+                <div class="gallery__item">
+                    <img src="images/gallery4.jpg" alt="">
+                    <div class="gallery__item-title">Остров Санторини</div>
+                </div>
+                <div class="gallery__item">
+                    <img src="images/gallery5.jpg" alt="">
+                    <div class="gallery__item-title">Акрополь в Линдосе</div>
+                </div>
+                <div class="gallery__item">
+                    <img src="images/gallery6.jpg" alt="">
+                    <div class="gallery__item-title">Пляж о. Закинтос</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="footer-wrapper">
+                <div class="footer__contacts">
+                    <div class="footer__title">Свяжитесь с нами</div>
+                    <ul class="footer__contacts-text">
+                        <li>+7 (987) 654-32-10</li>
+                        <li>+7 (495) 600-32-10</li>
+                        <li>greecetravel@gmail.com</li>
+                        <li>Москва, Пятницкое шоссе, д. 39</li>
+                    </ul>
+                    <ul class="footer__contacts-social">
+                        <li>
+                            <a class="icon-facebook" href="#"></a>
+                        </li>
+                        <li>
+                            <a class="icon-twitter" href="#"></a>
+                        </li>
+                        <li>
+                            <a class="icon-vk1" href="#"></a>
+                        </li>
+                        <li>
+                            <a class="icon-instagram" href="#"></a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer__or">
+                    <div class="footer__title footer__title-or">или</div>
+                </div>
+                <div class="footer__form" role="group" aria-label="Демонстрационная форма" data-archive-form><p data-archive-form-notice style="box-sizing:border-box;flex-basis:100%;width:100%;margin:0 0 12px;padding:8px 10px;border-radius:6px;background:#17202c;color:#fff;font:14px/1.5 Arial,sans-serif">Демонстрационная форма. Отправка отключена.</p>
+                    <div class="footer__title">Напишите нам</div>
+                    <input type="text" placeholder="Ваше имя" disabled>
+                    <input type="text" placeholder="Ваш email" disabled>
+                    <input type="text" placeholder="Ваше сообщение" disabled>
+                    <button disabled type="button">Отправить</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div style="display: none;" id="modal">
+        <div role="group" aria-label="Демонстрационная форма" data-archive-form><p data-archive-form-notice style="box-sizing:border-box;flex-basis:100%;width:100%;margin:0 0 12px;padding:8px 10px;border-radius:6px;background:#17202c;color:#fff;font:14px/1.5 Arial,sans-serif">Демонстрационная форма. Отправка отключена.</p>
+            <input type="text" class="form-field" placeholder="Ваше имя:" disabled>
+            <input type="text" class="form-field" placeholder="Ваш телефон:" disabled>
+            <button class="btn-general btn-modal" disabled type="button">Отправить</button>
+        </div>
+    </div>
+
+    <script src="/archive-vendor/jquery-3.8.0.min.js"></script>
+    <script src="js/jquery.fancybox.min.js"></script>
+    <script src="js/main.js"></script>
+
+
+</body>
+
+</html>

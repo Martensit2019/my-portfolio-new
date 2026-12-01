@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="8 10 112 112" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">Андрей Спичак — логотип</title><desc id="desc">Синее окно браузера с блоками интерфейса на фоне второго светлого окна</desc>
+<defs>
+  <linearGradient id="blue" x1="25" y1="24" x2="102" y2="88" gradientUnits="userSpaceOnUse"><stop stop-color="#2852F8"/><stop offset="1" stop-color="#234AF1"/></linearGradient>
+  <linearGradient id="ice" x1="46" y1="48" x2="117" y2="110" gradientUnits="userSpaceOnUse"><stop stop-color="#CDD9FF"/><stop offset="1" stop-color="#AABEFF"/></linearGradient>
+  <linearGradient id="tile" x1="37" y1="54" x2="93" y2="95" gradientUnits="userSpaceOnUse"><stop stop-color="#D5DEFF"/><stop offset="1" stop-color="#B5C9FF"/></linearGradient>
+</defs>
+<!-- second sheet, offset to create recognizable stacked-window silhouette -->
+<path d="M51 41.5H105.7C112.9 41.5 117.7 47.1 115.9 54.3L104.1 99.9C102.8 105.1 98.8 108.9 91.6 108.9H47.1C38.5 108.9 33.6 102.5 35.8 94.7L46 52.5C47.4 45.5 49.1 41.5 51 41.5Z" fill="url(#ice)"/>
+<!-- browser window outside -->
+<path d="M31.9 22.5H88.6C95.8 22.5 100.9 27.8 99.2 34.9L86.3 89.9C85.1 95.2 80.8 98.3 75.7 98.3H20.8C13.9 98.3 9.5 92.9 11.1 86.4L23.7 33C25.2 26.4 27.4 22.5 31.9 22.5Z" fill="url(#blue)"/>
+<!-- three control dots -->
+<circle cx="34.7" cy="34.7" r="3.5" fill="#FFF"/>
+<circle cx="46.5" cy="34.7" r="3.5" fill="#FFF"/>
+<circle cx="58.3" cy="34.7" r="3.5" fill="#FFF"/>
+<!-- white rounded browser UI outline -->
+<path d="M40.1 47.4H102.2C110.2 47.4 114.5 53.6 112.5 61.7L105.5 90.6C103.7 98.6 99.1 100.5 92.3 100.5H29C21 100.5 17.8 95.3 19.7 87.7L27.2 59.4C29.1 52.2 33.2 47.4 40.1 47.4Z" fill="white"/>
+<!-- large main panel -->
+<path d="M39.7 56H69.9C74.2 56 76.8 59.1 75.8 63L69.2 88.6C68.5 91.9 66 93.5 62.6 93.5H32.6C28.1 93.5 26.5 90.5 27.6 86.3L34.1 61.5C35.1 57.8 36.2 56 39.7 56Z" fill="url(#tile)"/>
+<!-- two right panels -->
+<path d="M84.4 55.9H101.5C105.1 55.9 106.4 58.4 105.6 62.4L103.3 70.2C102.7 72.6 100.4 74.3 97.5 74.3H80.6C77.2 74.3 75.5 72.1 76.4 69L78.8 60.6C79.5 57.7 81.4 55.9 84.4 55.9Z" fill="#2450F5"/>
+<path d="M80.4 77.3H97.3C100.8 77.3 102.2 79.7 101.3 82.7L99.6 88.3C98.8 91.2 97 93 93.8 93H77.2C73.9 93 72.7 90.4 73.5 87.3L75.1 82C75.9 79.1 77.5 77.3 80.4 77.3Z" fill="url(#tile)"/>
+</svg>

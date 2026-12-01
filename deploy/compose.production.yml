@@ -1,0 +1,43 @@
+# Пример будущего развёртывания с внешним закрытым PostgreSQL в РФ.
+# Запуск из корня: docker compose -f deploy/compose.production.yml ...
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      target: app
+    env_file:
+      - ${PORTFOLIO_APP_ENV_FILE:?Укажите защищённый production-файл окружения приложения}
+    environment:
+      NODE_ENV: production
+      APP_ENV: production
+      HOST: 0.0.0.0
+      PORT: 3000
+    ports:
+      - 127.0.0.1:3000:3000
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+  worker:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      target: worker
+    env_file:
+      - ${PORTFOLIO_WORKER_ENV_FILE:?Укажите защищённый production-файл окружения worker}
+    environment:
+      NODE_ENV: production
+      APP_ENV: production
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL

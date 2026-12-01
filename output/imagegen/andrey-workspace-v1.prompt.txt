@@ -1,0 +1,18 @@
+Mode: built-in image_gen
+
+Use case: identity-preserve.
+Create ONE photorealistic professional lifestyle portrait for Andrey Spichak's personal web developer website.
+
+Input images:
+1. andrey-original.jpg is the IDENTITY REFERENCE and edit target: the real man photographed in a car. Preserve this exact man's recognizable face, facial proportions, eyes, nose, mouth, receding very short buzz cut, stubble, natural apparent age, and realistic build. Do not make him younger, slimmer, more conventionally handsome, or replace him with a stock model.
+2. The supplied collage screenshot is a STYLE REFERENCE ONLY: bright candid photographs of people working at laptops in pleasant naturally lit home offices. Do not copy the other people's identities, the webpage layout, captions, red rectangle, or collage.
+3. galochka.webp is a real portfolio website SCREEN INSERT REFERENCE, only for the laptop display if the display is visible.
+
+Scene and transformation:
+Replace the car scene with a bright tasteful home workspace. The same man is seated naturally at a wooden desk with an open laptop, a small notebook and a coffee mug. Soft window daylight, a few real green plants in a softly blurred background, warm wood and calm neutral colors, similar to the photographic mood in reference 2. He wears a simple light blue casual shirt, sleeves naturally rolled, no tie or jacket. His torso is angled slightly toward the laptop while his head turns gently toward the camera, giving a restrained friendly closed-mouth smile. Keep his face close to frontal, clear and unmistakably recognizable from image 1.
+
+Composition:
+A single vertical 4:5 photograph, medium waist-up composition suitable for a portfolio About section. Include the full top of his head and comfortable headroom; his face is a major focal point in the upper half. A believable laptop and his naturally positioned hands are visible in the lower part. The laptop screen, at a plausible angle, can show the real Galochka website from image 3; keep it secondary and do not invent dashboards or fake credentials. Natural editorial portrait photography, realistic skin texture, subtle depth of field, high image quality.
+
+Constraints:
+Preserve the man's identity faithfully. No car, seatbelt, other people, artificial glamour retouching, exaggerated smile, altered hairline, new facial hair style, extra fingers, distorted hands, watermarks, labels, logos on clothing, pasted captions, decorative frames, webpage UI surrounding the image, or collage. This is one standalone portrait.

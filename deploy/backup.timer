@@ -1,0 +1,11 @@
+[Unit]
+Description=Пример расписания резервного копирования портфолио
+
+[Timer]
+# Пример. Владелец определяет расписание и хранение под свою цель.
+OnCalendar=*-*-* 03:00:00 UTC
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

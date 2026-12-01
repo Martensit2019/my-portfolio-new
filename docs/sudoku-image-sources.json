@@ -1,0 +1,11 @@
+{
+  "source": "https://sudoku-three-eta.vercel.app/",
+  "capturedAt": "2026-11-23T14:08:15.140Z",
+  "method": "Unmodified live application; normal UI clicks, viewport screenshots, WebP compression.",
+  "images": [
+    "/projects/sudoku.webp",
+    "/projects/sudoku-difficulty.webp",
+    "/projects/sudoku-notes.webp",
+    "/projects/sudoku-mobile.webp"
+  ]
+}

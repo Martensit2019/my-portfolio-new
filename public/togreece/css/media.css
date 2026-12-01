@@ -1,0 +1,208 @@
+@media(max-width: 1240px) {
+    .calc__wrapper::before {
+        right: -35px;
+    }
+    .calc__wrapper::after {
+        left: -25px;
+    }
+}
+
+@media(max-width: 1000px) {
+    .calc__wrapper::before {
+        background-repeat: no-repeat;
+        background-size: 280px;
+        width: 280px;
+        height: 144px;
+        top: -75px;
+        right: -10px;
+    }
+    .calc__wrapper::after {
+        background-repeat: no-repeat;
+        background-size: 160px;
+        width: 160px;
+        height: 92px;
+    }
+    .calc__form::before,
+    .calc__form::after {
+        display: none;
+    }
+}
+
+@media(max-width: 960px) {
+    .mayak {
+        display: none;
+    }
+    .header__content-title {
+        font-size: 83px;
+        letter-spacing: 2px;
+    }
+    .transfer__items,
+    .excursion__items,
+    .gallery__items {
+        justify-content: space-around;
+    }
+    .transfer__item,
+    .excursion__item,
+    .gallery__item {
+        margin-bottom: 20px;
+    }
+}
+
+@media(max-width: 900px) {
+    .header__content-title {
+        font-size: 75px;
+        letter-spacing: 1px;
+    }
+    .footer__or {
+        display: none;
+    }
+    .footer-wrapper {
+        margin: 0 auto;
+        padding: 0;
+        justify-content: space-around;
+    }
+}
+
+@media(max-width: 750px) {
+    .top__header-contacts a:nth-child(2) {
+        display: none;
+    }
+    .header__content-title,
+    .header__content-subtitle,
+    .header__content-desc {
+        max-width: 400px;
+        text-align: center;
+    }
+    .header__content-subtitle {
+        font-size: 20px;
+    }
+    .main__wrapper img {
+        display: none;
+    }
+    .main__list {
+        margin: 0 auto;
+    }
+    .calc__wrapper::before {
+        background-size: 200px;
+        width: 200px;
+        height: 103px;
+        top: -47px;
+        right: -10px;
+    }
+    .transfer,
+    .excursion,
+    .gallery {
+        padding: 45px 0 45px;
+    }
+}
+
+@media(max-width: 600px) {
+    .top__header-contacts a:last-child {
+        display: none;
+    }
+    .menu ul {
+        display: none;
+    }
+    .menu__btn {
+        display: block;
+    }
+    .menu ul {
+        display: none;
+        position: absolute;
+        top: 102px;
+        right: 0;
+        left: 0;
+        background-color: #0d385c;
+        border-bottom: 1px solid #fff;
+        z-index: 10;
+    }
+    .menu li+li {
+        margin-left: 0;
+    }
+    .menu li {
+        display: block;
+        text-align: center;
+        border-bottom: 1px solid #fff;
+    }
+    .menu li:hover {
+        background-color: #f2880b;
+    }
+    .menu li:hover::after {
+        background-color: transparent;
+    }
+    .menu a {
+        display: block;
+        line-height: 50px;
+    }
+    .menu a:hover {
+        color: #fff;
+        border-bottom: 0px solid transparent;
+    }
+    .calc {
+        padding: 70px 0 80px;
+    }
+    .calc__wrapper {
+        padding-bottom: 20px;
+    }
+    .calc__form-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+    .calc__departure,
+    .calc__arrival {
+        margin: 0 auto;
+    }
+    .calc__form input.range {
+        display: block;
+        margin: 10px 20px;
+    }
+    .calc__wrapper::before {
+        background-size: 100px;
+        width: 100px;
+        height: 103px;
+        top: -10px;
+    }
+    .calc__wrapper::after {
+        background-size: 115px;
+        width: 115px;
+        height: 67px;
+    }
+}
+
+@media(max-width: 450px) {
+    .header__content {
+        padding-top: 50px;
+    }
+    .header__content-title {
+        font-size: 55px;
+    }
+    .header__content-subtitle {
+        padding-top: 15px;
+        font-size: 16px;
+    }
+    .header__content-desc {
+        font-size: 14px;
+        margin-top: 25px;
+    }
+    .btn-mob {
+        display: block;
+        margin: 0 auto;
+    }
+    .main {
+        padding-top: 50px;
+    }
+    .calc__wrapper::before,
+    .calc__wrapper::after,
+    .calc__form::before,
+    .calc__form::after {
+        display: none;
+    }
+    .transfer,
+    .excursion,
+    .gallery {
+        padding: 45px 0 0px;
+    }
+    .footer {
+        padding: 140px 0 55px;
+    }
+}

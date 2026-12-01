@@ -1,0 +1,22 @@
+Mode: built-in image_gen
+
+Use case: identity-preserve and compositing.
+Create ONE coherent photorealistic photograph by editing the previously generated portrait.
+
+Input roles, in this exact order:
+1. andrey-workspace-v1.png is the EDIT TARGET: preserve its specific man, recognizable face, light blue casual shirt, natural skin texture, friendly restrained expression, warm wooden desk and bright leafy daylight mood.
+2. andrey-original.jpg is the PRIMARY REAL IDENTITY REFERENCE. Keep this exact person's face, natural apparent age, facial proportions, eyes, receding very short buzz cut, brown stubble, and realistic build. Do not change him into the man in the pose reference.
+3. The screenshot with a curved ultrawide monitor is the WORKSTATION REFERENCE ONLY: use a similar wide curved display on a sturdy dark Y-shaped stand, large natural wood desk, separate slim keyboard and mouse, headphones on the desk, smartphone on a stand, plants, and a closed slim laptop at the front-left. Replace the original edit target's single open laptop setup with this workstation. Do not copy its movie content, screenshot border, dark website background, search buttons, or caption overlay.
+4. The screenshot of a dark-haired man seated at a desk is the POSE AND CAMERA COMPOSITION REFERENCE ONLY. Place OUR man on the right side of the photograph, sitting sideways toward the desk and monitor on the left, torso directed toward his work, head turned naturally back toward the camera. Camera looks diagonally across the desk from the front-left, slightly elevated. Show his upper body, both forearms and naturally positioned hands. Use only that seated pose and camera angle, not the reference man's identity, dark hair, black T-shirt, collectibles, or room decor.
+
+Scene:
+A comfortable professional home office beside a large window, soft natural daylight and green foliage outside, tasteful plants, warm wood, uncluttered realistic workspace. The wide curved monitor is on the left/back of the desk; OUR man in his light blue shirt is on the right. The curved monitor shows a believable web development workspace with two or three side-by-side windows: the Galochka website already visible in image 1 and a secondary code editor. No movie or streaming app screens. Keyboard and mouse sit in front of the monitor. Headphones and a phone stand are visible but subordinate. A closed laptop rests at the near-left edge, as in workstation reference 3. A plain mug and a small notebook may remain from image 1.
+
+Composition and photographic treatment:
+One landscape 4:3 image, similar overall composition and seated body placement to pose reference 4, enough room to show the wide display and the man together without crowding. His face is clearly visible and recognizable, almost facing the lens despite his body facing the desk. Relaxed shoulders, slight closed-mouth smile. Realistic perspective, plausible monitor curvature and scale, anatomically natural hands, authentic editorial lifestyle photography, gentle depth of field, warm daylight matching the previous portrait. Not a fashion campaign or a cinematic fantasy.
+
+Identity invariants:
+The exact same Andrey as images 1 and 2: preserve head shape, eye spacing, nose, mouth, receding hairline, short stubble and natural age. No younger stock-model face, full thick hair, changed beard, different physique, or heavy beautification.
+
+Avoid:
+Collage, split panels, pasted rectangular image fragments, two different men, distorted ultrawide monitor, extra fingers or arms, unnatural neck twist, flashy gaming RGB, floating objects, exaggerated fake dashboards, watermarks, captions, browser/pinterest UI around the photograph, 'Открыть веб-сайт' buttons, decorative frames, or text overlays. Deliver a single standalone finished photograph.

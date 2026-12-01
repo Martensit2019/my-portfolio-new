@@ -1,0 +1,7 @@
+<script setup lang="ts">
+import { consentDocument, operator } from '#shared/legal'
+usePageSeo('Согласие на обработку персональных данных', 'Отдельное согласие для рассмотрения заявки и обратной связи.', '/consent')
+const { data, error } = await useFetch('/api/v1/consent', { key: 'lead-consent' })
+const preview = computed(() => data.value?.content || (operator.isTest ? consentDocument(30) : 'Документ пока не опубликован. Приём заявок отключён.'))
+</script>
+<template><section class="section legal-section"><div class="container legal-content"><span class="eyebrow">Работа с данными</span><h1>Согласие на обработку персональных данных</h1><p class="legal-date">Версия {{ data?.version || operator.documentVersion }}</p><p v-if="data?.isTest || operator.isTest" class="legal-draft">Тестовая редакция для локальной разработки. Используйте исключительно синтетические данные. Перед production оператор должен заполнить реквизиты и проверить документ.</p><p v-if="error" class="legal-draft">Показан предварительный текст. Действующая версия ещё недоступна; отправка формы не подтверждается.</p><p v-for="(paragraph, index) in preview.split('\n\n')" :key="index">{{ paragraph }}</p><p>С <NuxtLink to="/privacy">политикой обработки персональных данных</NuxtLink> можно ознакомиться отдельно.</p><NuxtLink to="/contacts" class="button button-outline">Вернуться к контактам</NuxtLink></div></section></template>

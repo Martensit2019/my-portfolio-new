@@ -1,0 +1,11 @@
+[Unit]
+Description=Регулярная проверка сроков и временных записей
+
+[Timer]
+# Пример расписания. Оператор обязан согласовать его с политикой хранения.
+OnCalendar=hourly
+Persistent=true
+RandomizedDelaySec=60
+
+[Install]
+WantedBy=timers.target

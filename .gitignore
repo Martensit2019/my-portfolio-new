@@ -1,0 +1,17 @@
+node_modules/
+.nuxt/
+.output/
+.vercel/
+.data/
+.env
+.env.*
+!.env.example
+test-results/
+*.log
+*.dump
+*.backup
+*.sql.gz
+*.dump.sha256
+*.dump.age*
+erasure-ledger-*.json*
+coverage/

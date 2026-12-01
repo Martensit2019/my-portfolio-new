@@ -1,0 +1,158 @@
+{
+  "jquery": {
+    "version": "3.8.0",
+    "source": "https://code.jquery.com/jquery-3.8.0.min.js",
+    "sha256": "42c9beb67d11f78edb63796d0d9bfb074d0fc1a20b47ad72fcb7fb0f3dc6a6fe",
+    "license": "https://raw.githubusercontent.com/jquery/jquery/3.8.0/LICENSE.txt"
+  },
+  "fonts": [
+    {
+      "family": "Montserrat",
+      "cssSource": "https://fonts.googleapis.com/css2?family=Montserrat:wght@400..900&display=swap",
+      "licenseSource": "https://raw.githubusercontent.com/google/fonts/main/ofl/montserrat/OFL.txt",
+      "files": [
+        {
+          "subset": "cyrillic",
+          "filename": "montserrat-cyrillic-a187b077090f.woff2",
+          "source": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459W1hyzbi.woff2",
+          "sha256": "a187b077090fe8ae3fd2d7496aabbeae604819c718a282e0afc92df72b450766"
+        },
+        {
+          "subset": "cyrillic-ext",
+          "filename": "montserrat-cyrillic-ext-0f7f5f2fbb4e.woff2",
+          "source": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WRhyzbi.woff2",
+          "sha256": "0f7f5f2fbb4eae126790fe6f01659ab3ee0806e8038a941908e893020569f51a"
+        },
+        {
+          "subset": "latin",
+          "filename": "montserrat-latin-06b16db7a969.woff2",
+          "source": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2",
+          "sha256": "06b16db7a969135d48d38c49183be7fb88d4452e2a3011957c7851941f4e4879"
+        },
+        {
+          "subset": "latin-ext",
+          "filename": "montserrat-latin-ext-54d9a78b7ff6.woff2",
+          "source": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2",
+          "sha256": "54d9a78b7ff60b689ad9f3017ffac8547b5d871afec733f6c1c3ae36577ee504"
+        }
+      ]
+    },
+    {
+      "family": "PT Sans",
+      "cssSource": "https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap",
+      "licenseSource": "https://raw.githubusercontent.com/google/fonts/main/ofl/ptsans/OFL.txt",
+      "files": [
+        {
+          "subset": "cyrillic",
+          "filename": "pt-sans-cyrillic-05795f7954ba.woff2",
+          "source": "https://fonts.gstatic.com/s/ptsans/v18/jizfRExUiTo99u79B_mh0OqtLQ0Z.woff2",
+          "sha256": "05795f7954ba178292fce413dc9ac82838415d4d6f7e6afbce2eeefa34f461d1"
+        },
+        {
+          "subset": "cyrillic-ext",
+          "filename": "pt-sans-cyrillic-ext-5da273f9411e.woff2",
+          "source": "https://fonts.gstatic.com/s/ptsans/v18/jizfRExUiTo99u79B_mh0OOtLQ0Z.woff2",
+          "sha256": "5da273f9411e641a407b6a6aa67874686ee2a4acded3fd217aa43841df945e53"
+        },
+        {
+          "subset": "cyrillic-ext",
+          "filename": "pt-sans-cyrillic-ext-a456e541d462.woff2",
+          "source": "https://fonts.gstatic.com/s/ptsans/v18/jizaRExUiTo99u79D0-ExdGM.woff2",
+          "sha256": "a456e541d46212de8f58e41f4350f5b9904c52ec3dfdfeb71354db60a18a3fc5"
+        },
+        {
+          "subset": "cyrillic",
+          "filename": "pt-sans-cyrillic-f283e584f001.woff2",
+          "source": "https://fonts.gstatic.com/s/ptsans/v18/jizaRExUiTo99u79D0aExdGM.woff2",
+          "sha256": "f283e584f001db04b39f339e859454a205c431c576c6a33af9259e54415db1bd"
+        },
+        {
+          "subset": "latin",
+          "filename": "pt-sans-latin-05ea99a48ece.woff2",
+          "source": "https://fonts.gstatic.com/s/ptsans/v18/jizfRExUiTo99u79B_mh0O6tLQ.woff2",
+          "sha256": "05ea99a48ece3c624fd9df15f5cf4e1d94703bde9ed2b384495900f55e28befe"
+        },
+        {
+          "subset": "latin",
+          "filename": "pt-sans-latin-2dea6190c113.woff2",
+          "source": "https://fonts.gstatic.com/s/ptsans/v18/jizaRExUiTo99u79D0KExQ.woff2",
+          "sha256": "2dea6190c113af617923c6b71f7f10ffbdf72074556f79963610254fe40e49be"
+        },
+        {
+          "subset": "latin-ext",
+          "filename": "pt-sans-latin-ext-7e3cada9d8a2.woff2",
+          "source": "https://fonts.gstatic.com/s/ptsans/v18/jizfRExUiTo99u79B_mh0OCtLQ0Z.woff2",
+          "sha256": "7e3cada9d8a24e34ffc07f3e8f5c864cc64d1555bce5153f42af8801e8cbe48a"
+        },
+        {
+          "subset": "latin-ext",
+          "filename": "pt-sans-latin-ext-94dc178a50c4.woff2",
+          "source": "https://fonts.gstatic.com/s/ptsans/v18/jizaRExUiTo99u79D0yExdGM.woff2",
+          "sha256": "94dc178a50c462bb9b38f4927cdbb17834993053c9d491690d72c3f2092c00e1"
+        }
+      ]
+    },
+    {
+      "family": "PT Serif",
+      "cssSource": "https://fonts.googleapis.com/css2?family=PT+Serif:wght@700&display=swap",
+      "licenseSource": "https://raw.githubusercontent.com/google/fonts/main/ofl/ptserif/OFL.txt",
+      "files": [
+        {
+          "subset": "cyrillic",
+          "filename": "pt-serif-cyrillic-bec4e724c49b.woff2",
+          "source": "https://fonts.gstatic.com/s/ptserif/v19/EJRSQgYoZZY2vCFuvAnt66qWVyvHpA.woff2",
+          "sha256": "bec4e724c49bde6d6b3f15038c8015f5dc7c810bdaadd3aee537ab72afc50e4a"
+        },
+        {
+          "subset": "cyrillic-ext",
+          "filename": "pt-serif-cyrillic-ext-7efb01f9207e.woff2",
+          "source": "https://fonts.gstatic.com/s/ptserif/v19/EJRSQgYoZZY2vCFuvAnt66qfVyvHpA.woff2",
+          "sha256": "7efb01f9207ed4e39f36438e601867e81e1bf863312bf04a31ed4687a3c73012"
+        },
+        {
+          "subset": "latin",
+          "filename": "pt-serif-latin-bf23a7a4eebe.woff2",
+          "source": "https://fonts.gstatic.com/s/ptserif/v19/EJRSQgYoZZY2vCFuvAnt66qSVys.woff2",
+          "sha256": "bf23a7a4eebedbb87d4084a69496b29815914a18e339a00f5dc73a03c9c9328f"
+        },
+        {
+          "subset": "latin-ext",
+          "filename": "pt-serif-latin-ext-94cdabe31b81.woff2",
+          "source": "https://fonts.gstatic.com/s/ptserif/v19/EJRSQgYoZZY2vCFuvAnt66qcVyvHpA.woff2",
+          "sha256": "94cdabe31b8195f0691d18eda86ea1fed049be7cd21eea22c858ad6dd6cc306b"
+        }
+      ]
+    },
+    {
+      "family": "Roboto",
+      "cssSource": "https://fonts.googleapis.com/css2?family=Roboto:wght@400..900&display=swap",
+      "licenseSource": "https://raw.githubusercontent.com/google/fonts/main/ofl/roboto/OFL.txt",
+      "files": [
+        {
+          "subset": "cyrillic",
+          "filename": "roboto-cyrillic-481dd0c01e6b.woff2",
+          "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3iUBGEe.woff2",
+          "sha256": "481dd0c01e6bbb129fd147eb5d8571016193cba141c4627ca60ceabdb5a46ea8"
+        },
+        {
+          "subset": "cyrillic-ext",
+          "filename": "roboto-cyrillic-ext-01f94d674db5.woff2",
+          "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3GUBGEe.woff2",
+          "sha256": "01f94d674db55952c35898fa4da22c3e7065c3cc4dbbcc9cb7beb8b6b017fbc9"
+        },
+        {
+          "subset": "latin",
+          "filename": "roboto-latin-1404ca348bd7.woff2",
+          "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+          "sha256": "1404ca348bd75ef836f4dd8b6f2cc719458642d1237c368296b2fc652dca47dc"
+        },
+        {
+          "subset": "latin-ext",
+          "filename": "roboto-latin-ext-cedb374b05a3.woff2",
+          "source": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3KUBGEe.woff2",
+          "sha256": "cedb374b05a35034cf96db185db4eeb8f8ce49e1a56197673702ff11b5533d6e"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+export const leadStatuses = ['new', 'viewed', 'contacted', 'in_discussion', 'proposal_sent', 'accepted', 'rejected', 'spam', 'archived'] as const
+export const leadPriorities = ['low', 'normal', 'high', 'urgent'] as const
+export const leadSources = ['contact_form', 'callback_form', 'service_form', 'quiz', 'manual', 'telegram', 'email', 'website_chat', 'max', 'other'] as const
+export const statusLabels: Record<typeof leadStatuses[number], string> = { new: 'Новая', viewed: 'Просмотрена', contacted: 'Связались', in_discussion: 'В обсуждении', proposal_sent: 'Предложение отправлено', accepted: 'Согласована', rejected: 'Отказ', spam: 'Спам', archived: 'Архив' }
+export const priorityLabels: Record<typeof leadPriorities[number], string> = { low: 'Низкий', normal: 'Обычный', high: 'Высокий', urgent: 'Срочный' }
+export const sourceLabels: Record<typeof leadSources[number], string> = { contact_form: 'Контактная форма', callback_form: 'Обратный звонок', service_form: 'Страница услуги', quiz: 'Квиз', manual: 'Вручную', telegram: 'Telegram', email: 'Email', website_chat: 'Чат сайта', max: 'MAX', other: 'Другое' }
+export const methodLabels = { telegram: 'Telegram', max: 'MAX', phone: 'Телефон', email: 'Email' } as const
+export const processingLabels: Record<string, string> = { active: 'Разрешена', restricted: 'Ограничена' }
+export const basisLabels: Record<string, string> = { consent: 'Согласие', contract: 'Договор', legal_obligation: 'Законная обязанность' }
+export const notificationLabels: Record<string, string> = { pending: 'Ожидает', processing: 'В работе', sent: 'Отправлено', failed: 'Ошибка', disabled: 'Отключено' }
+export const eventLabels: Record<string, string> = { created: 'Заявка создана', manual_created: 'Добавлена вручную', updated: 'Статус или приоритет изменён', note_added: 'Заметка добавлена', note_updated: 'Заметка изменена', note_deleted: 'Заметка удалена', privacy_rectify: 'Данные уточнены', privacy_withdraw: 'Согласие отозвано', privacy_restrict: 'Обработка ограничена', retention_expired: 'Истёк срок хранения', seed_status: 'Тестовый статус установлен' }

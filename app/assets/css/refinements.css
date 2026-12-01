@@ -1,0 +1,40 @@
+/* Keep words intact instead of automatic syllable hyphenation. */
+html { -webkit-hyphens: none; hyphens: none; }
+/* Readable secondary content within the existing light palette. */
+:root { --muted: #566276; }
+.eyebrow, .hero .eyebrow, .service-kind, .section-caption, .section-note,
+.project-meta, .tags span, .service-card .tags span, .form-note,
+.optional, .consent-label, .field-error, .footer-bottom, .footer-contact a,
+.photo-caption span, .contact-copy .eyebrow,
+.about-copy .eyebrow, .standards-intro .eyebrow, .hero-bottom,
+.case-facts span, .breadcrumbs { font-size: 14px; line-height: 1.65; }
+.form-field input::placeholder, .form-field textarea::placeholder { color: #657188; opacity: 1; }
+.service-card p, .project-card > p, .standards-inner > article p,
+.about-copy p:not(.large-text), .faq-list summary,
+.faq-list details p, .contact-copy > p, .detail-card p { font-size: 16px; }
+.hero-description { font-size: 17px; }
+.tags { flex-wrap: wrap; }
+.faq-list summary { line-height: 1.6; }
+.contact-footnote { line-height: 1.7; }
+.standards-inner > * { min-width: 0; }
+.standards-inner > article { justify-content: flex-start; }
+.standards-inner > article > :is(svg, img) { flex-shrink: 0; display: block; }
+.standards-intro h2, .standards-inner > article h3, .standards-inner > article p { overflow-wrap: normal; hyphens: none; }
+.filter-bar button span { font-size: 14px; }
+.filter-bar button.active span { color: #fff; opacity: 1; }
+@media (max-width: 767px) {
+  .hero-description { font-size: 16px; }
+  .hero .eyebrow { letter-spacing: .055em; }
+  .hero-benefits { gap: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .service-card, .project-visual { transition: none; }
+}
+@media (max-width: 479px) {
+  .standards-inner { grid-template-columns: minmax(0, 1fr); }
+  .standards-intro { grid-column: 1; }
+}
+
+/* Button focus uses a subtle tonal change instead of an outline ring. */
+:is(button, .button, [role="button"]):focus { outline: none; }
+:is(button, .button, [role="button"]):focus-visible { filter: brightness(.94); text-decoration: underline; text-underline-offset: .2em; }

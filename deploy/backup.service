@@ -1,0 +1,16 @@
+[Unit]
+Description=Резервное копирование PostgreSQL портфолио
+After=network-online.target postgresql.service
+
+[Service]
+Type=oneshot
+User=portfolio-backup
+WorkingDirectory=/srv/portfolio/current
+EnvironmentFile=/etc/portfolio/backup.env
+ExecStart=/usr/bin/node --import tsx scripts/backup.ts
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+# Адаптировать к BACKUP_DIRECTORY и владельцу каталога.
+ReadWritePaths=/var/lib/portfolio-backups

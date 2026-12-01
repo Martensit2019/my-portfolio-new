@@ -1,0 +1,7 @@
+<script setup lang="ts">
+import { site } from '~/data/site'
+import { availableContacts } from '#shared/utils/contact-links'
+const contactLinks = availableContacts(site)
+const { settingsOpen } = useAnalytics()
+</script>
+<template><footer class="site-footer"><div class="container"><div class="footer-top"><div><NuxtLink to="/" class="brand" aria-label="Андрей Спичак Веб-разработчик — на главную"><BrandLogo /></NuxtLink><p>Сайты, за которыми стоит человек.</p></div><nav aria-label="Навигация в подвале"><NuxtLink to="/services/websites">Сайты под ключ</NuxtLink><NuxtLink to="/services/automation">Telegram-боты</NuxtLink><NuxtLink to="/for-agencies">Для студий</NuxtLink></nav><nav aria-label="Дополнительные страницы"><NuxtLink to="/portfolio">Проекты</NuxtLink><NuxtLink to="/contacts">Контакты</NuxtLink></nav><div class="footer-contact"><TelegramLink source="footer">Написать в Telegram <AppIcon name="telegram" :size="18" /></TelegramLink><a v-if="contactLinks.max" :href="contactLinks.max" target="_blank" rel="noopener noreferrer">Написать в MAX</a><a :href="`mailto:${site.email}`">{{ site.email }}</a></div></div><div class="footer-bottom"><span>© {{ new Date().getFullYear() }} Андрей Спичак</span><div><NuxtLink to="/privacy">Конфиденциальность</NuxtLink><NuxtLink to="/consent">Согласие на обработку данных</NuxtLink><button type="button" class="plain-button" @click="settingsOpen = true">Настройки cookie</button></div><span>С вниманием к деталям </span></div></div></footer></template>

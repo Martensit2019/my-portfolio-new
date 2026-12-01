@@ -1,0 +1,25 @@
+{
+  "description": "Реальные материалы опубликованных лендингов. Обложки собираются в HTML/CSS без генерации изображений. Разработка продуктов не приписывается автору портфолио.",
+  "sources": [
+    {
+      "slug": "turbohub",
+      "url": "https://th2.turbohub.website/assets/product-shots/pivot-builder-light-sharp.jpg",
+      "local": "/projects/details/turbohub.webp"
+    },
+    {
+      "slug": "kep",
+      "url": "https://kapp2.turbohub.website/assets/product/kep-answer.webp",
+      "local": "/projects/details/kep.webp"
+    },
+    {
+      "slug": "galochka",
+      "url": "https://galochka2.turbohub.website/assets/galochka/product/kpi-dashboard.webp",
+      "local": "/projects/details/galochka.webp"
+    },
+    {
+      "slug": "rpabot",
+      "url": "https://rpabot2.turbohub.website/assets/svg/document-flow.svg",
+      "local": "/projects/details/rpabot.svg"
+    }
+  ]
+}
