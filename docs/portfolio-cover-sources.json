@@ -3,22 +3,22 @@
   "sources": [
     {
       "slug": "turbohub",
-      "url": "https://th2.turbohub.website/assets/product-shots/pivot-builder-light-sharp.jpg",
+      "url": "https://turbohub.site/assets/product-shots/pivot-builder-light-sharp.jpg",
       "local": "/projects/details/turbohub.webp"
     },
     {
       "slug": "kep",
-      "url": "https://kapp2.turbohub.website/assets/product/kep-answer.webp",
+      "url": "https://kep.turbohub.site/assets/product/kep-answer.webp",
       "local": "/projects/details/kep.webp"
     },
     {
       "slug": "galochka",
-      "url": "https://galochka2.turbohub.website/assets/galochka/product/kpi-dashboard.webp",
+      "url": "https://galochka.turbohub.site/assets/galochka/product/kpi-dashboard.webp",
       "local": "/projects/details/galochka.webp"
     },
     {
       "slug": "rpabot",
-      "url": "https://rpabot2.turbohub.website/assets/svg/document-flow.svg",
+      "url": "https://rpa.turbohub.site/assets/svg/document-flow.svg",
       "local": "/projects/details/rpabot.svg"
     }
   ]

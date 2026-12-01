@@ -3,10 +3,10 @@ import sharp from 'sharp'
 import { writeFile } from 'node:fs/promises'
 
 const projects = [
-  { slug: 'turbohub', url: 'https://th2.turbohub.website/' },
-  { slug: 'kep', url: 'https://kapp2.turbohub.website/' },
-  { slug: 'galochka', url: 'https://galochka2.turbohub.website/' },
-  { slug: 'rpabot', url: 'https://rpabot2.turbohub.website/' },
+  { slug: 'turbohub', url: 'https://turbohub.site/' },
+  { slug: 'kep', url: 'https://kep.turbohub.site/' },
+  { slug: 'galochka', url: 'https://galochka.turbohub.site/' },
+  { slug: 'rpabot', url: 'https://rpa.turbohub.site/' },
 ]
 const browser = await chromium.launch()
 const sources = []

@@ -1,7 +1,7 @@
 [
   {
     "slug": "turbohub",
-    "source": "https://th2.turbohub.website/",
+    "source": "https://turbohub.site/",
     "viewport": {
       "width": 390,
       "height": 844
@@ -11,7 +11,7 @@
   },
   {
     "slug": "kep",
-    "source": "https://kapp2.turbohub.website/",
+    "source": "https://kep.turbohub.site/",
     "viewport": {
       "width": 390,
       "height": 844
@@ -21,7 +21,7 @@
   },
   {
     "slug": "galochka",
-    "source": "https://galochka2.turbohub.website/",
+    "source": "https://galochka.turbohub.site/",
     "viewport": {
       "width": 390,
       "height": 844
@@ -31,7 +31,7 @@
   },
   {
     "slug": "rpabot",
-    "source": "https://rpabot2.turbohub.website/",
+    "source": "https://rpa.turbohub.site/",
     "viewport": {
       "width": 390,
       "height": 844

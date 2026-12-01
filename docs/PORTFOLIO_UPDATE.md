@@ -4,10 +4,10 @@
 
 У новых проектов есть скриншоты опубликованных страниц, краткие описания, отдельные кейсы и ссылки:
 
-- [TurboHUB](https://th2.turbohub.website/)
-- [КЭП](https://kapp2.turbohub.website/)
-- [Галочка](https://galochka2.turbohub.website/)
-- [RPAbot](https://rpabot2.turbohub.website/)
+- [TurboHUB](https://turbohub.site/)
+- [КЭП](https://kep.turbohub.site/)
+- [Галочка](https://galochka.turbohub.site/)
+- [RPAbot](https://rpa.turbohub.site/)
 
 Источники и время съёмки сохранены в `sunbay-project-sources.json`. Кейсы описывают разработку лендингов и подключение CRM-форм, без присвоения разработки самих продуктов и без неподтверждённых показателей.
 
